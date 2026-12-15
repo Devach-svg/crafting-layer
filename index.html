@@ -58,14 +58,19 @@ a{color:#1B6FC2}a:hover{color:#14589F}
 </div>
 </div>
 <div style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
-<svg viewBox="0 0 480 570" role="img" aria-label="왼쪽은 선으로 그린 3D 모델, 오른쪽은 층층이 쌓여 출력된 모습으로 이어지는 곰 모양 피규어 일러스트" style="width: 100%; max-width: 460px; height: auto">
+<svg viewBox="0 0 480 570" role="img" aria-label="왼쪽은 선으로 그린 3D 모델, 오른쪽은 층층이 쌓여 출력된 모습으로 이어지는 로봇 모양 피규어 일러스트" style="width: 100%; max-width: 460px; height: auto">
 <defs>
 <g id="pf-fig">
 <ellipse cx="240" cy="500" rx="150" ry="28"/>
-<path d="M170 490 C170 385 192 332 240 332 C288 332 310 385 310 490 Z"/>
-<circle cx="170" cy="160" r="30"/>
-<circle cx="310" cy="160" r="30"/>
-<circle cx="240" cy="235" r="88"/>
+<rect x="180" y="330" width="120" height="162" rx="16"/>
+<rect x="142" y="346" width="34" height="112" rx="17"/>
+<rect x="304" y="346" width="34" height="112" rx="17"/>
+<rect x="222" y="304" width="36" height="30"/>
+<rect x="154" y="216" width="20" height="46" rx="6"/>
+<rect x="306" y="216" width="20" height="46" rx="6"/>
+<rect x="172" y="166" width="136" height="140" rx="28"/>
+<rect x="237" y="124" width="6" height="46"/>
+<circle cx="240" cy="116" r="14"/>
 </g>
 <pattern id="pf-layers" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="6" width="8" height="2" fill="#FFFFFF" fill-opacity="0.32"/></pattern>
 <clipPath id="pf-left"><rect x="0" y="0" width="240" height="570"/></clipPath>
@@ -74,26 +79,22 @@ a{color:#1B6FC2}a:hover{color:#14589F}
 <g clip-path="url(#pf-left)">
 <use href="#pf-fig" fill="#FFFFFF" fill-opacity="0.6" stroke="#1B6FC2" stroke-width="2"/>
 <g fill="none" stroke="#1B6FC2" stroke-width="1.3" stroke-opacity="0.8">
-<ellipse cx="240" cy="235" rx="62" ry="88"/>
-<ellipse cx="240" cy="235" rx="30" ry="88"/>
-<ellipse cx="240" cy="235" rx="88" ry="24"/>
-<ellipse cx="240" cy="190" rx="76" ry="20"/>
-<ellipse cx="240" cy="280" rx="76" ry="20"/>
-<path d="M175 440 Q240 462 305 440"/>
-<path d="M180 400 Q240 420 300 400"/>
-<path d="M196 364 Q240 380 284 364"/>
-<path d="M240 332 V490"/>
-<path d="M208 338 Q190 410 184 488"/>
+<path d="M206 166 V306 M240 166 V306 M172 212 H308 M172 258 H308"/>
+<path d="M210 330 V492 M240 330 V492 M180 372 H300 M180 414 H300 M180 456 H300"/>
+<path d="M159 346 V458 M142 402 H176"/>
 <ellipse cx="240" cy="500" rx="100" ry="19"/>
 <ellipse cx="240" cy="500" rx="50" ry="9"/>
+<rect x="252" y="358" width="36" height="36" rx="4" stroke-opacity="0"/>
 </g>
-<circle cx="212" cy="240" r="9" fill="none" stroke="#1B6FC2" stroke-width="2"/>
+<rect x="198" y="224" width="30" height="26" rx="6" fill="none" stroke="#1B6FC2" stroke-width="2"/>
+<path d="M200 282 H240" fill="none" stroke="#1B6FC2" stroke-width="2"/>
 </g>
 <g clip-path="url(#pf-right)">
 <use href="#pf-fig" fill="#F26A2E"/>
 <use href="#pf-fig" fill="url(#pf-layers)"/>
-<circle cx="268" cy="240" r="9" fill="#0C1B2E"/>
-<ellipse cx="240" cy="272" rx="14" ry="10" fill="#0C1B2E"/>
+<rect x="252" y="224" width="30" height="26" rx="6" fill="#0C1B2E"/>
+<rect x="240" y="280" width="40" height="5" rx="2.5" fill="#0C1B2E"/>
+<rect x="252" y="358" width="36" height="36" rx="5" fill="#0C1B2E" fill-opacity="0.85"/>
 </g>
 <line x1="240" y1="110" x2="240" y2="535" stroke="#0C1B2E" stroke-width="1" stroke-dasharray="4 5"/>
 <text x="130" y="556" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="1.5" fill="#14589F">3D MODEL</text>
