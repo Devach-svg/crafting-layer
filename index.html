@@ -58,70 +58,46 @@ a{color:#1B6FC2}a:hover{color:#14589F}
 </div>
 </div>
 <div style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
-<svg viewBox="0 0 480 570" role="img" aria-label="왼쪽은 선으로 그린 3D 모델, 오른쪽은 층층이 쌓여 출력된 모습으로 이어지는 뿔 왕관을 쓴 여성 캐릭터 흉상 일러스트" style="width: 100%; max-width: 460px; height: auto">
+<svg viewBox="0 0 480 570" role="img" aria-label="왼쪽은 선으로 그린 3D 모델, 오른쪽은 층층이 쌓여 출력된 모습으로 이어지는 곰 모양 피규어 일러스트" style="width: 100%; max-width: 460px; height: auto">
 <defs>
-<path id="pf-hair" d="M240 66 C128 66 84 178 92 316 C98 410 76 470 64 520 L416 520 C404 470 382 410 388 316 C396 178 352 66 240 66 Z"/>
-<path id="pf-body" d="M104 524 C112 468 180 440 240 440 C300 440 368 468 376 524 Z"/>
-<path id="pf-neck" d="M212 380 H268 V450 Q240 468 212 450 Z"/>
-<path id="pf-face" d="M172 226 C172 320 204 392 240 404 C276 392 308 320 308 226 C308 160 282 126 240 126 C198 126 172 160 172 226 Z"/>
-<g id="pf-crown">
-<path d="M206 158 C144 152 104 96 112 20 C134 72 178 98 232 110 Z"/>
-<path d="M274 158 C336 152 376 96 368 20 C346 72 302 98 248 110 Z"/>
-<path d="M168 176 L240 130 L312 176 L312 192 L240 150 L168 192 Z"/>
-<path d="M240 118 L254 146 L240 176 L226 146 Z"/>
+<g id="pf-fig">
+<ellipse cx="240" cy="500" rx="150" ry="28"/>
+<path d="M170 490 C170 385 192 332 240 332 C288 332 310 385 310 490 Z"/>
+<circle cx="170" cy="160" r="30"/>
+<circle cx="310" cy="160" r="30"/>
+<circle cx="240" cy="235" r="88"/>
 </g>
 <pattern id="pf-layers" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="6" width="8" height="2" fill="#FFFFFF" fill-opacity="0.32"/></pattern>
 <clipPath id="pf-left"><rect x="0" y="0" width="240" height="570"/></clipPath>
 <clipPath id="pf-right"><rect x="240" y="0" width="240" height="570"/></clipPath>
-<g id="pf-all"><use href="#pf-hair"/><use href="#pf-body"/><use href="#pf-neck"/><use href="#pf-face"/><use href="#pf-crown"/><rect x="70" y="520" width="340" height="26" rx="4"/></g>
 </defs>
 <g clip-path="url(#pf-left)">
-<g fill="#FFFFFF" fill-opacity="0.6" stroke="#1B6FC2" stroke-width="2" stroke-linejoin="round">
-<use href="#pf-hair"/><use href="#pf-body"/><use href="#pf-neck"/>
-<use href="#pf-face"/><use href="#pf-crown"/>
-<rect x="70" y="520" width="340" height="26" rx="4"/>
+<use href="#pf-fig" fill="#FFFFFF" fill-opacity="0.6" stroke="#1B6FC2" stroke-width="2"/>
+<g fill="none" stroke="#1B6FC2" stroke-width="1.3" stroke-opacity="0.8">
+<ellipse cx="240" cy="235" rx="62" ry="88"/>
+<ellipse cx="240" cy="235" rx="30" ry="88"/>
+<ellipse cx="240" cy="235" rx="88" ry="24"/>
+<ellipse cx="240" cy="190" rx="76" ry="20"/>
+<ellipse cx="240" cy="280" rx="76" ry="20"/>
+<path d="M175 440 Q240 462 305 440"/>
+<path d="M180 400 Q240 420 300 400"/>
+<path d="M196 364 Q240 380 284 364"/>
+<path d="M240 332 V490"/>
+<path d="M208 338 Q190 410 184 488"/>
+<ellipse cx="240" cy="500" rx="100" ry="19"/>
+<ellipse cx="240" cy="500" rx="50" ry="9"/>
 </g>
-<g fill="none" stroke="#1B6FC2" stroke-width="1.3" stroke-opacity="0.75">
-<path d="M210 126 C190 200 190 330 240 404"/>
-<path d="M176 226 C176 250 200 258 240 258 M176 290 C190 310 215 316 240 316 M190 350 C205 366 225 372 240 372"/>
-<path d="M240 126 V404"/>
-<path d="M200 70 C130 150 130 300 112 520 M160 80 C110 200 118 340 90 520 M226 70 C190 170 176 300 150 520"/>
-<path d="M130 470 H350 M112 420 H368 M118 520 H240" stroke-opacity="0.35"/>
-<path d="M150 524 C190 490 210 470 240 470"/>
-</g>
-<g fill="none" stroke="#1B6FC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M190 236 Q208 224 230 236 Q208 246 190 236 Z"/>
-<circle cx="210" cy="236" r="5"/>
-<path d="M186 218 Q208 206 232 216"/>
-<path d="M240 250 Q232 278 238 288"/>
-<path d="M240 334 Q224 340 212 332"/>
-</g>
+<circle cx="212" cy="240" r="9" fill="none" stroke="#1B6FC2" stroke-width="2"/>
 </g>
 <g clip-path="url(#pf-right)">
-<g stroke-linejoin="round">
-<use href="#pf-hair" fill="#C9501A"/>
-<use href="#pf-body" fill="#E7702F"/>
-<use href="#pf-neck" fill="#F08A4B"/>
-<use href="#pf-face" fill="#F8A86F"/>
-<use href="#pf-crown" fill="#FFD9BA"/>
-<rect x="70" y="520" width="340" height="26" rx="4" fill="#0C1B2E"/>
+<use href="#pf-fig" fill="#F26A2E"/>
+<use href="#pf-fig" fill="url(#pf-layers)"/>
+<circle cx="268" cy="240" r="9" fill="#0C1B2E"/>
+<ellipse cx="240" cy="272" rx="14" ry="10" fill="#0C1B2E"/>
 </g>
-<g fill="none" stroke="#8E3510" stroke-width="1.6" stroke-opacity="0.55" stroke-linecap="round">
-<path d="M280 70 C350 150 350 300 368 520 M320 80 C370 200 362 340 390 520 M254 70 C290 170 304 300 330 520"/>
-</g>
-<use href="#pf-all" fill="url(#pf-layers)"/>
-<g stroke-linecap="round" stroke-linejoin="round">
-<path d="M250 236 Q272 222 292 236 Q272 247 250 236 Z" fill="#FFFFFF"/>
-<circle cx="271" cy="236" r="7" fill="#0C1B2E"/>
-<path d="M248 218 Q272 205 296 216" fill="none" stroke="#0C1B2E" stroke-width="3"/>
-<path d="M240 250 Q248 278 242 288" fill="none" stroke="#B8541E" stroke-width="2.5"/>
-<path d="M238 334 Q256 342 270 332 Q256 350 238 342 Z" fill="#B8341E"/>
-<path d="M240 126 L254 146 L240 176 Z" fill="#14589F"/>
-</g>
-</g>
-<line x1="240" y1="20" x2="240" y2="548" stroke="#0C1B2E" stroke-width="1" stroke-dasharray="4 5"/>
-<text x="130" y="564" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="1.5" fill="#14589F">3D MODEL</text>
-<text x="350" y="564" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="1.5" fill="#0C1B2E">PRINTED</text>
+<line x1="240" y1="110" x2="240" y2="535" stroke="#0C1B2E" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="130" y="556" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="1.5" fill="#14589F">3D MODEL</text>
+<text x="350" y="556" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="1.5" fill="#0C1B2E">PRINTED</text>
 </svg>
 </div>
 </div>
